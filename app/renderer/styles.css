@@ -412,9 +412,9 @@ select.input { appearance: none; padding-right: 32px; background-image: linear-g
 .a-vers { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
 
 /* fix: keep 3-column layout inside the Game versions addon chooser */
-.apanel .a-head { align-items: center; padding: 0; }
-.apanel .arow { grid-template-columns: minmax(0, 1fr) auto auto; gap: 18px; min-height: 40px; padding: 0; font-size: 13.5px; }
-.apanel .a-name { display: flex; align-items: baseline; gap: 10px; }
+.card.list .apanel .a-head { align-items: center; padding: 0; }
+.card.list .apanel .arow { grid-template-columns: minmax(0, 1fr) auto auto; gap: 18px; min-height: 40px; padding: 0; font-size: 13.5px; }
+.card.list .apanel .a-name { display: flex; align-items: baseline; gap: 10px; }
 
 /* addon wishlist */
 .wl-add { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; }
